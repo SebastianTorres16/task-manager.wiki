@@ -1,4 +1,4 @@
-MVP (Producto Mínimo Viable)
+## MVP (Producto Mínimo Viable)
 El MVP incluirá las siguientes funcionalidades:
 
 * Agregar nuevas tareas con título y descripción.
